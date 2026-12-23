@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research programme, please cite it."
+title: Computational Philosophy
+authors:
+  - family-names: Cortes
+    given-names: Jessie
+repository-code: https://github.com/jessiecortes/computational-philosophy
+type: software
